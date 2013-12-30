@@ -116,6 +116,7 @@ static void handleRunawayException(std::exception *e)
 int main(int argc, char *argv[])
 {
     // Command-line options take precedence:
+    ParseEnvironment();
     ParseParameters(argc, argv);
 
     // Internal string conversion is all UTF-8
